@@ -12,6 +12,9 @@ public static void main(String[] args) {
  .orElse("No palindrome found");
 
  System.out.println("First Palindrome then break: " + firstPalindrome);
+  System.out.println(firstPalindrome);
+   System.out.println("login and logout here");
+
  
 }
 }
