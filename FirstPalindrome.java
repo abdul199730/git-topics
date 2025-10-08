@@ -14,6 +14,8 @@ public static void main(String[] args) {
  System.out.println("First Palindrome then break: " + firstPalindrome);
   System.out.println(firstPalindrome);
    System.out.println("login and logout here");
+   System.out.println("please follow");
+
 
  
 }
