@@ -1,0 +1,7 @@
+add and remove user
+change the roles
+manage the databasase
+closing the connection
+
+change 1 
+chage 2
