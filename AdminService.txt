@@ -1,7 +1,7 @@
 add and remove user
 change the roles
 manage the databasase
-closing the database  connection
+closing the database mysql connection
 
 change 1 
 chage 2
