@@ -1,7 +1,5 @@
 gadd and remove user
-change the roles
 manage the databasase
-closing the oracle database connection
+closing the database mysql connection
 
-change 1 
 chage 2 in my database
