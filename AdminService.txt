@@ -1,7 +1,7 @@
-add and remove user
+gadd and remove user
 change the roles
 manage the databasase
-closing the database  connection
+closing the oracle database connection
 
 change 1 
-chage 2
+chage 2 in my database
